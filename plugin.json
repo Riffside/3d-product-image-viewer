@@ -1,0 +1,34 @@
+{
+  "slug": "riffside-3d-product-image-viewer",
+  "name": "نمایشگر سه‌بعدی محصول ووکامرس",
+  "summary": "مدل GLB و نقاط توضیحی قابل کلیک را به صفحهٔ محصول اضافه می‌کند.",
+  "features": [
+    "اتصال مدل GLB به محصول",
+    "ثبت نما و توضیح هر نقطه",
+    "بارگذاری نمایشگر هنگام باز کردن تب"
+  ],
+  "requires": "Active WooCommerce and PHP 7.4 or newer",
+  "asset_pattern": "riffside-3d-product-image-viewer-*.zip",
+  "translations": {
+    "fa": {
+      "title": "نمایشگر سه‌بعدی محصول ووکامرس",
+      "description": "مدل GLB و نقاط توضیحی قابل کلیک را به صفحهٔ محصول اضافه می‌کند.",
+      "requirements": "WooCommerce فعال و PHP 7.4 یا بالاتر",
+      "features": [
+        "اتصال مدل GLB به محصول",
+        "ثبت نما و توضیح هر نقطه",
+        "بارگذاری نمایشگر هنگام باز کردن تب"
+      ]
+    },
+    "en": {
+      "title": "3D Product Image Viewer for WooCommerce",
+      "description": "Add a GLB model and clickable detail points to a WooCommerce product page.",
+      "requirements": "Active WooCommerce and PHP 7.4 or newer",
+      "features": [
+        "Attach a GLB model to a product",
+        "Save a camera view and description for each point",
+        "Load the viewer when the product tab opens"
+      ]
+    }
+  }
+}

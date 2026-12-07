@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.js text eol=lf
+*.php text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+riffside-3d-product-image-viewer/assets/model-viewer.min.js -text
+riffside-3d-product-image-viewer/assets/model-viewer-LICENSE.txt -text
